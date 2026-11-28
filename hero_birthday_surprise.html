@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Hero ❤️</title>
+<style>
+:root{--pink:#ff6f9f;--deep:#b83267;--soft:#fff0f5}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#71314d;background:radial-gradient(circle at top,#fff 0,#ffe5ef 42%,#ffc5da 100%);overflow-x:hidden}
+main{max-width:760px;margin:auto;padding:28px 18px 55px;text-align:center;position:relative;z-index:1}
+.tag{font:600 12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#b84d78;margin-top:20px}
+h1{font-size:clamp(38px,9vw,68px);line-height:1.05;margin:18px 0 10px;color:#b83267}
+.subtitle{font:16px Arial,sans-serif;color:#96506c}
+.heart{font-size:36px;animation:pulse 1.3s infinite;display:inline-block}
+.card{background:#ffffffc9;border:1px solid #fff;border-radius:26px;padding:28px 22px;margin:26px auto;box-shadow:0 15px 45px #b8326720;backdrop-filter:blur(8px)}
+button{border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(135deg,#ff8db4,#d84f83);color:white;font-weight:bold;font-size:15px;box-shadow:0 8px 20px #c94c7c40;cursor:pointer}
+button:active{transform:scale(.98)}
+#letter{display:none;text-align:left;line-height:1.8;font-size:17px}
+#letter h2{text-align:center;color:#b83267}
+.gift{font-size:65px;margin:10px 0 18px;animation:bob 2s infinite}
+.small{font:13px Arial,sans-serif;color:#a45c79}
+footer{font:13px Arial,sans-serif;color:#a45c79;margin-top:30px}
+.float{position:fixed;bottom:-30px;color:#e65b91;opacity:.35;animation:rise linear infinite;z-index:0;pointer-events:none}
+@keyframes pulse{50%{transform:scale(1.16)}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+</style>
+</head>
+<body>
+<main>
+  <div class="tag">A little surprise, made just for you</div>
+  <div class="heart">♡</div>
+  <h1>Happy Birthday,<br>Hero!</h1>
+  <p class="subtitle">Aaj ka din tumhare naam. Lots of smiles, love &amp; pink wishes. 💗</p>
+  <section class="card">
+    <div class="gift">🎁</div>
+    <h2>Ek chhota sa surprise...</h2>
+    <p>Is gift ko open karo — tumhare liye kuch special hai.</p>
+    <button id="openBtn" onclick="openLetter()">Open your surprise 💌</button>
+    <div id="letter">
+      <h2>Dear Hero ❤️</h2>
+      <p>Happy Birthday! Aaj ka din bahut special hai, kyunki aaj tumhara birthday hai. I hope tumhari life khushiyon, success aur beautiful moments se bhari rahe.</p>
+      <p>Thank you meri life mein itni saari smiles aur yaadein add karne ke liye. Kabhi-kabhi words kam pad jaate hain, but I genuinely wish ki tumhara har dream poora ho aur tum hamesha apne aap par proud feel karo.</p>
+      <p>Life ke har naye chapter mein tumhe happiness, peace aur endless reasons to smile milen. Aaj खूब enjoy karna, cake khana aur apna special day yaadgaar banana!</p>
+      <p style="text-align:center;color:#b83267;font-weight:bold">Once again, Happy Birthday, Hero! 💗</p>
+      <p style="text-align:right">With lots of love,<br>Your favourite person ♡</p>
+    </div>
+  </section>
+  <p class="small">Made with love, just for your birthday ✨</p>
+  <footer>♡ Keep smiling, birthday boy ♡</footer>
+</main>
+<script>
+function openLetter(){
+  document.getElementById('letter').style.display='block';
+  document.getElementById('openBtn').style.display='none';
+  document.querySelector('.gift').textContent='💝';
+}
+for(let i=0;i<16;i++){
+  const el=document.createElement('div');el.className='float';el.textContent=['♡','♥','✦'][i%3];
+  el.style.left=(Math.random()*100)+'%';el.style.animationDuration=(8+Math.random()*9)+'s';
+  el.style.animationDelay=(-Math.random()*15)+'s';el.style.fontSize=(16+Math.random()*22)+'px';document.body.appendChild(el);
+}
+</script>
+</body>
+</html>
